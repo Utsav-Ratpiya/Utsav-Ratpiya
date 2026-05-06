@@ -70,54 +70,19 @@
 
 ---
 
-
-
 # 🚀 Featured Projects
 
-## 🧠 Person Identification System using CNN
-
-🔍 Deep Learning based person identification system using CNN, MobileNet Transfer Learning & TensorFlow/Keras.
-
-🔗 Repository:
-https://github.com/Utsav-Ratpiya/Person-identification-system
-
----
-
-## 📊 MCU Dashboard using Power BI
-
-Interactive Marvel Cinematic Universe dashboard for analytics and data visualization.
-
-🔗 Repository:
-https://github.com/Utsav-Ratpiya/MCU-Movie-Analysis-Dashboard
+| Project                                                                                            | Description                                                                                                                              | Tech Stack                                           |
+| -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| 🧠 [Person Identification System](https://github.com/Utsav-Ratpiya/Person-identification-system)   | Deep Learning based person identification system using CNN, MobileNet Transfer Learning & TensorFlow/Keras with Hugging Face deployment. | `Deep Learning` `CNN` `TensorFlow` `Computer Vision` |
+| 🎬 [Movie Recommender AI](https://github.com/Utsav-Ratpiya/Movie-recommender-ai)                   | AI-powered movie recommendation system with interactive recommendation engine and modern UI.                                             | `Machine Learning` `Python` `Recommendation System`  |
+| 🎵 [Musical Instrument Classifier](https://github.com/Utsav-Ratpiya/Musical-instrument-classifier) | Deep Learning model for musical instrument classification using CNN and TensorFlow.                                                      | `Deep Learning` `TensorFlow` `CNN`                   |
+| 🍔 [Food Healthiness Predictor](https://github.com/Utsav-Ratpiya/Food-healthiness-predictor)       | Machine Learning web application that predicts food healthiness using nutritional features.                                              | `Machine Learning` `Python` `Data Analysis`          |
+| 📊 [MCU Dashboard](https://github.com/Utsav-Ratpiya/MCU-Movie-Analysis-Dashboard)                  | Interactive Marvel Cinematic Universe dashboard for analytics and visualization.                                                         | `Power BI` `Data Visualization` `Analytics`          |
 
 ---
 
-## 🎬 Movie Recommender AI
 
-AI-powered movie recommendation system with interactive recommendation engine and modern UI.
-
-🔗 Repository:
-https://github.com/Utsav-Ratpiya/Movie-recommender-ai
-
----
-
-## 🎵 Musical Instrument Classifier
-
-Deep Learning model for musical instrument classification using TensorFlow and CNN.
-
-🔗 Repository:
-https://github.com/Utsav-Ratpiya/Musical-instrument-classifier
-
----
-
-## 🍔 Food Healthiness Predictor
-
-Machine Learning web application that predicts food healthiness based on nutritional features.
-
-🔗 Repository:
-https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
-
----
 
 <!--
 ## 📈 GitHub Stats
@@ -130,7 +95,7 @@ https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
 
 </div>
 
-
+-->
 
 ## 🔥 GitHub Streak
 
@@ -140,7 +105,7 @@ https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
 
 </div>
 
--->
+
 
 # 📚 Currently Exploring
 
@@ -163,6 +128,8 @@ https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
 
 [![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)](https://github.com/Utsav-Ratpiya)
 
+[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge\&logo=gmail)](mailto:utsavratpiya44@gmail.com)
+
 </div>
 
 
@@ -170,6 +137,8 @@ https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
 # 💡 Profile Vision
 
 > Building intelligent AI-powered systems through Machine Learning, Deep Learning, Computer Vision, and Data Analytics.
+---
+> 💼 Open to AI/ML, Deep Learning, Data Analytics & Software Development opportunities.
 
 ---
 
@@ -178,3 +147,16 @@ https://github.com/Utsav-Ratpiya/Food-healthiness-predictor
  ⭐ Thanks for visiting my profile!
 
 </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
